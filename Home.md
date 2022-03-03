@@ -1,1 +1,1 @@
-Welcome to the kokon wiki!
+[KOK:on project PRD](./KOK:on-project-PRD)
