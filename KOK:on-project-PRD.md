@@ -4,13 +4,13 @@ This document outlines the scope and required functionality for the _KOK:on_ pro
 
 # Summary
 
-In the wake of the Russian invasion of Ukraine, hundreds of thousands of people migrated to Poland. They have various needs, and one of them is a temporary place to live. Our project aims to connect the volunteers and people who need shelter.
+In the wake of the Russian invasion of Ukraine, hundreds of thousands of people migrated to Poland. They have various needs, and one of them is a temporary place to live. Our project aims to connect the hosts and people who need shelter.
 
 ## Glossary of terms
 
 **Host** — a person who offers accommodation for people in need.
 **Beneficiary** — a person who uses the accommodation provided by the Host.
-**Coordinator** — a person who makes sure that the accommodation facility, Host and Beneficiary meet program’s requirements and ensures that all safety protocols are observed.
+**Volunteer** — a person who makes sure that the accommodation facility, Host and Beneficiary meet program’s requirements and ensures that all safety protocols are observed.
 **Accommodation Unit** — a house/apartment/room owned by the Host and made available to Beneficiaries
 
 # Basic functionality
@@ -24,7 +24,7 @@ The system needs to support the following use cases:
   * I want to register myself as a person who needs accommodation
     * Specify basic identification data of people, number of pets, special dietary requirements, etc.
   * I want to be notified when accommodation becomes available
-* As a Coordinator
+* As a Volunteer
   * I want to list and filter Accommodation Units by the following criteria:
     * Type
     * Location
@@ -39,7 +39,7 @@ The system needs to support the following use cases:
     * See a checklist of subtasks
     * Mark subtasks as done (and/or provide additional comments?)
 * As a System Administrator
-  * I want to manage the list of Coordinators
+  * I want to manage the list of Volunteer
   * I want to view the audit trail of PII as required by regulations
 
 These use cases will be handled by the following user-facing components:
