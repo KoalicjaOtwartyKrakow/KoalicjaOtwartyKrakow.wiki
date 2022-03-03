@@ -9,8 +9,11 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 ## Glossary of terms
 
 **Host** — a person who offers accommodation for people in need.
+
 **Beneficiary** — a person who uses the accommodation provided by the Host.
+
 **Volunteer** — a person who makes sure that the accommodation facility, Host and Beneficiary meet program’s requirements and ensures that all safety protocols are observed.
+
 **Accommodation Unit** — a house/apartment/room owned by the Host and made available to Beneficiaries
 
 # Basic functionality
