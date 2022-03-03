@@ -47,5 +47,7 @@ The system needs to support the following use cases:
 
 These use cases will be handled by the following user-facing components:
 
-* A mobile app for Beneficiaries
-* A web app for all types of users
+* A mobile app
+* A web app
+
+How the functionality and audience is split between these two is TBD.
