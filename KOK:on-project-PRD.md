@@ -19,6 +19,7 @@ The system needs to support the following use cases:
 
 * As a Host
   * I want to register my house/apartment/room as an accommodation unit available for the Beneficiaries.
+  * I want to download an agreement formula.
 * As a Beneficiary
   * I want to register myself as a person who needs accommodation
     * Specify basic identification data of people, number of pets, special dietary requirements, etc.
@@ -40,3 +41,8 @@ The system needs to support the following use cases:
 * As a System Administrator
   * I want to manage the list of Coordinators
   * I want to view the audit trail of PII as required by regulations
+
+These use cases will be handled by the following user-facing components:
+
+* A mobile app for Beneficiaries
+* A web app for all types of users
