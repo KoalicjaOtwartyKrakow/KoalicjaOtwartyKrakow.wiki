@@ -10,9 +10,9 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 
 **Host** — a person who offers accommodation for people in need.
 
-**Beneficiary** — a person who uses the accommodation provided by the Host.
+**Guest** — a person who uses the accommodation provided by the Host.
 
-**Volunteer** — a person who makes sure that the accommodation facility, Host and Beneficiary meet program’s requirements and ensures that all safety protocols are observed.
+**Volunteer** — a person who makes sure that the accommodation facility, Host and Guest meet program’s requirements and ensures that all safety protocols are observed.
 
 **Accommodation Unit** — a house/apartment/room owned by the Host and made available to Beneficiaries
 
@@ -20,39 +20,54 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 
 The system needs to support the following use cases:
 
-* As a Host
-  * I want to register my house/apartment/room as an accommodation unit available for the Beneficiaries, specifying the following data points:
+## As a Host
+
+* I want to register in the system.
+  * Registration is performed in two steps: providing authentication data and registering the Accommodation Unit.
+    * I can at least use email/password authentication, but FB/Google will be nice to have.
+    * The system verifies that I'm a legitimate user by verifying my phone number.
+  * The Accommodation Unit will be described by:
     * Address
     * Capacity
     * Type
     * …
-  * I want to download an agreement formula.
-* As a Beneficiary
-  * I want to register myself as a person who needs accommodation
-    * Specify basic identification data of people, number of pets, special dietary requirements, etc.
-  * I want to be notified when accommodation becomes available
-* As a Volunteer
-  * I want to list Accommodation Units
-    * Filter by the following criteria:
-      * Type
-      * Location
-      * Capacity
-      * …
-    * See the occupancy status (as difference between the capacity and the number of occupants).
-  * I want to list and filter Beneficiaries (criteria?)
-    * In this context, filter and sort the list of applicable Accommodation Units
-  * I want to assign an Accommodation Unit to a Beneficiary
-    * After picking a Beneficiary from the list, see a list of available Accommodation Units that would fulfill requirements of a given Beneficiary
-    * See detailed information of the Beneficiary side by side with the list of Accommodation Units
-  * I want to inspect a newly registered host and accommodation unit
-    * See a checklist of subtasks
-    * Mark subtasks as done (and/or provide additional comments?)
-  * I want to check in with a Beneficiary after a given period of time
-    * See a checklist of subtasks
-    * Mark subtasks as done (and/or provide additional comments?)
-* As a System Administrator
-  * I want to manage the list of Volunteer
-  * I want to view the audit trail of PII as required by regulations
+* If I leave after providing authentication data, I can sign in and go back to registering the Accommodation Unit.
+* I want to download an agreement formula.
+
+## As a Guest
+
+* Using my mobile, I want to register myself as a person who needs accommodation
+  * Specify basic identification data of people, number of pets, special dietary requirements, etc.
+* Alternatively, I want to call one of the Volunteers to register me, providing the same data.
+* I want to be notified when accommodation becomes available.
+
+## As a Volunteer
+
+* I want to list Accommodation Units
+  * Filter by the following criteria:
+    * Type
+    * Location
+    * Capacity
+    * …
+  * See the occupancy status (as difference between the capacity and the number of occupants).
+* I want to list and filter Beneficiaries (criteria?)
+  * In this context, filter and sort the list of applicable Accommodation Units
+* I want to assign an Accommodation Unit to a Guest
+  * After picking a Guest from the list, see a list of available Accommodation Units that would fulfill requirements of a given Guest
+  * See detailed information of the Guest side by side with the list of Accommodation Units
+* I want to inspect a newly registered host and accommodation unit
+  * See a checklist of subtasks
+  * Mark subtasks as done (and/or provide additional comments?)
+* I want to check in with a Guest after a given period of time
+  * See a checklist of subtasks
+  * Mark subtasks as done (and/or provide additional comments?)
+
+## As a System Administrator
+
+* I want to manage the list of Volunteers
+* I want to view the audit trail of PII as required by regulations (to be specified with legal)
+
+## System components
 
 These use cases will be handled by the following user-facing components:
 
