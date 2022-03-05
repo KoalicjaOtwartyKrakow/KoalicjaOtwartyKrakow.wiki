@@ -20,6 +20,13 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 
 The system needs to support the following use cases:
 
+## As a Guest
+
+* Using my mobile, I want to register myself as a person who needs accommodation
+  * Specify basic identification data of people, number of pets, special dietary requirements, etc.
+* Alternatively, I want to call one of the Volunteers to register me, providing the same data.
+* I want to be notified when accommodation becomes available.
+
 ## As a Host
 
 * I want to register in the system.
@@ -33,13 +40,6 @@ The system needs to support the following use cases:
     * …
 * If I leave after providing authentication data, I can sign in and go back to registering the Accommodation Unit.
 * I want to download an agreement formula.
-
-## As a Guest
-
-* Using my mobile, I want to register myself as a person who needs accommodation
-  * Specify basic identification data of people, number of pets, special dietary requirements, etc.
-* Alternatively, I want to call one of the Volunteers to register me, providing the same data.
-* I want to be notified when accommodation becomes available.
 
 ## As a Volunteer
 
