@@ -52,8 +52,8 @@ The system needs to support the following use cases:
 
 * I want to register in the system.
   * Registration is performed in two steps: providing authentication data and registering the Accommodation Unit.
-    * I can at least use email/password authentication, but FB/Google will be nice to have.
-    * The system verifies that I'm a legitimate user by verifying my phone number.
+    * I can at least use email/password or phone number/password authentication, but FB/Google will be nice to have.
+    * The system verifies that I provided my own email and/or my own phone number using a one-time code.
   * The Accommodation Unit will be described by:
     * Address
     * Capacity
