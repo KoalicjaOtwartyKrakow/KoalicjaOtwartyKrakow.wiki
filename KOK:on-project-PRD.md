@@ -21,20 +21,29 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 The system needs to support the following use cases:
 
 * As a Host
-  * I want to register my house/apartment/room as an accommodation unit available for the Beneficiaries.
+  * I want to register my house/apartment/room as an accommodation unit available for the Beneficiaries, specifying the following data points:
+    * Address
+    * Capacity
+    * Type
+    * …
   * I want to download an agreement formula.
 * As a Beneficiary
   * I want to register myself as a person who needs accommodation
     * Specify basic identification data of people, number of pets, special dietary requirements, etc.
   * I want to be notified when accommodation becomes available
 * As a Volunteer
-  * I want to list and filter Accommodation Units by the following criteria:
-    * Type
-    * Location
-    * Capacity
-    * …
+  * I want to list Accommodation Units
+    * Filter by the following criteria:
+      * Type
+      * Location
+      * Capacity
+      * …
+    * See the occupancy status (as difference between the capacity and the number of occupants).
   * I want to list and filter Beneficiaries (criteria?)
-  * I want to assign an Accommodation Unit with a Beneficiary
+    * In this context, filter and sort the list of applicable Accommodation Units
+  * I want to assign an Accommodation Unit to a Beneficiary
+    * After picking a Beneficiary from the list, see a list of available Accommodation Units that would fulfill requirements of a given Beneficiary
+    * See detailed information of the Beneficiary side by side with the list of Accommodation Units
   * I want to inspect a newly registered host and accommodation unit
     * See a checklist of subtasks
     * Mark subtasks as done (and/or provide additional comments?)
