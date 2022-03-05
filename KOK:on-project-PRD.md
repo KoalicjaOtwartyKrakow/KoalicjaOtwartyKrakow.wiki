@@ -27,20 +27,6 @@ The system needs to support the following use cases:
 * Alternatively, I want to call one of the Volunteers to register me, providing the same data.
 * I want to be notified when accommodation becomes available.
 
-## As a Host
-
-* I want to register in the system.
-  * Registration is performed in two steps: providing authentication data and registering the Accommodation Unit.
-    * I can at least use email/password authentication, but FB/Google will be nice to have.
-    * The system verifies that I'm a legitimate user by verifying my phone number.
-  * The Accommodation Unit will be described by:
-    * Address
-    * Capacity
-    * Type
-    * …
-* If I leave after providing authentication data, I can sign in and go back to registering the Accommodation Unit.
-* I want to download an agreement formula.
-
 ## As a Volunteer
 
 * I want to list Accommodation Units
@@ -61,6 +47,20 @@ The system needs to support the following use cases:
 * I want to check in with a Guest after a given period of time
   * See a checklist of subtasks
   * Mark subtasks as done (and/or provide additional comments?)
+
+## As a Host
+
+* I want to register in the system.
+  * Registration is performed in two steps: providing authentication data and registering the Accommodation Unit.
+    * I can at least use email/password authentication, but FB/Google will be nice to have.
+    * The system verifies that I'm a legitimate user by verifying my phone number.
+  * The Accommodation Unit will be described by:
+    * Address
+    * Capacity
+    * Type
+    * …
+* If I leave after providing authentication data, I can sign in and go back to registering the Accommodation Unit.
+* I want to download an agreement formula.
 
 ## As a System Administrator
 
