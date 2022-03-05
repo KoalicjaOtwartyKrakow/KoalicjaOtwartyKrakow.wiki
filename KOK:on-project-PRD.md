@@ -20,14 +20,14 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 
 The system needs to support the following use cases:
 
-## As a Guest
+## As a Guest (Priority: 1)
 
 * Using my mobile, I want to register myself as a person who needs accommodation
   * Specify basic identification data of people, number of pets, special dietary requirements, etc.
 * Alternatively, I want to call one of the Volunteers to register me, providing the same data.
 * I want to be notified when accommodation becomes available.
 
-## As a Volunteer
+## As a Volunteer (Priority: 1)
 
 * I want to list Accommodation Units
   * Filter by the following criteria:
@@ -48,7 +48,7 @@ The system needs to support the following use cases:
   * See a checklist of subtasks
   * Mark subtasks as done (and/or provide additional comments?)
 
-## As a Host
+## As a Host (Priority: 2)
 
 * I want to register in the system.
   * Registration is performed in two steps: providing authentication data and registering the Accommodation Unit.
