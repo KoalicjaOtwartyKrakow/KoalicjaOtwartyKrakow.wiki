@@ -14,7 +14,7 @@ In the wake of the Russian invasion of Ukraine, hundreds of thousands of people 
 
 **Volunteer** — a person who makes sure that the accommodation facility, Host and Guest meet program’s requirements and ensures that all safety protocols are observed.
 
-**Accommodation Unit** — a house/apartment/room owned by the Host and made available to Beneficiaries
+**Accommodation Unit** — a house/apartment/room owned by the Host and made available to Guests
 
 # Basic functionality
 
@@ -36,7 +36,7 @@ The system needs to support the following use cases:
     * Capacity
     * …
   * See the occupancy status (as difference between the capacity and the number of occupants).
-* I want to list and filter Beneficiaries (criteria?)
+* I want to list and filter Guests (criteria?)
   * In this context, filter and sort the list of applicable Accommodation Units
 * I want to assign an Accommodation Unit to a Guest
   * After picking a Guest from the list, see a list of available Accommodation Units that would fulfill requirements of a given Guest
